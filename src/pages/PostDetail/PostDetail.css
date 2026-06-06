@@ -1,0 +1,34 @@
+.postcard-body{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(106, 85, 85);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+img{
+    border-radius: 20px;
+    border: solid white 2px;
+}
+
+span{
+    color: antiquewhite;
+    font-weight: normal;
+}
+
+.title-span{
+    font-size: 24px;
+}
+
+h3{
+    color: white;
+    font-size: 45px;
+}
+
+p{
+    font-size: 24px;
+    font-weight: bold;
+}

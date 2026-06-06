@@ -1,0 +1,17 @@
+.post-card{
+    width: 100%;
+    border: white solid 2px;
+    border-radius: 20px;
+}
+
+.post-card img{
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+}
+
+.post-card h4{
+    font-size: 24px;
+    margin: 10px 0;
+    padding: 0;
+}
