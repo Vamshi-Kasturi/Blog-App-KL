@@ -5,15 +5,32 @@ import posts from "../../posts";
 
 function PostDetail() {
   const [currentPost, setCurrentPost] = useState([]);
+  const [error, setError] = useState("")
   const { id } = useParams();
   console.log(id);
   useEffect(() => {
-    const post = posts.find((item) => item.post_id === Number(id));
-    setCurrentPost(post);
+      const post = posts.find((item) => item.post_id === Number(id));
+      if(!post){
+        setError("Post Not Found");
+      }
+      setCurrentPost(post);
+    
   }, [id]);
-  console.log(currentPost);
 
-  return( <div className="postcard-body">
+  if (error) {
+    return (
+      <div className="not-found">
+        <h1>404</h1>
+        <h2>Post Not Found</h2>
+        <p>The post you're looking for doesn't exist.</p>
+      </div>
+    );
+  }
+
+  return( 
+  
+
+  <div className="postcard-body">
     <img src={currentPost.movie_img} alt="" />
     <h3 > <span className="title-span">Title : </span>{currentPost.post_title}</h3>
     <p className="director"><span>Director : </span>{currentPost.movie_director}</p>
